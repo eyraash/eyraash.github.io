@@ -589,7 +589,7 @@ function front(c,W,H){
   let g=c.createLinearGradient(0,580,0,720);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,1)');c.fillStyle=g;c.fillRect(0,580,W,H-580);
   g=c.createLinearGradient(0,0,0,150);g.addColorStop(0,'rgba(0,0,0,.85)');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,0,W,150);
   rr(c,W/2-56,26,112,20,10);c.fillStyle='#1c1c1c';c.fill();c.strokeStyle='rgba(255,255,255,.18)';c.lineWidth=2;c.stroke();
-  c.fillStyle=CK.wt;c.font='800 30px Syne,'+F;c.fillText('syahirah.',36,98);
+  c.fillStyle=CK.wt;c.font='800 30px Syne,'+F;c.fillText('syera.',36,98);
   c.fillStyle=CK.ac;c.font='600 18px '+F;c.textAlign='right';c.fillText('PORTFOLIO',W-36,94);c.textAlign='left';
   c.fillStyle='#fff';c.font='800 42px Syne,'+F;c.fillText('Syahirah Balqis',40,752);
   c.fillStyle=CK.sf;c.font='500 22px '+F;c.fillText('Software Developer · Web, Mobile & UI/UX',40,788);
@@ -600,7 +600,7 @@ function back(c,W,H){
   rr(c,0,0,W,H,40);c.fillStyle=CK.bk;c.fill();c.save();rr(c,0,0,W,H,40);c.clip();if(!BLUSH&&leoImg.naturalWidth){c.globalAlpha=.16;for(let yy=0;yy<H;yy+=200)for(let xx=0;xx<W;xx+=200)c.drawImage(leoImgD,xx,yy,200,200);c.globalAlpha=1;}
   rr(c,W/2-56,26,112,20,10);c.fillStyle='#000';c.fill();
   c.save();c.translate(W-36,H-40);c.rotate(-Math.PI/2);c.font='800 118px Syne,'+F;c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=2;c.strokeText('PORTFOLIO',0,0);c.restore();
-  c.fillStyle=CK.wt;c.font='800 62px Syne,'+F;c.fillText('syahirah',40,170);c.fillStyle=CK.ac;c.fillText('.',40+c.measureText('syahirah').width,170);
+  c.fillStyle=CK.wt;c.font='800 62px Syne,'+F;c.fillText('syera',40,170);c.fillStyle=CK.ac;c.fillText('.',40+c.measureText('syera').width,170);
   c.fillStyle=CK.sf;c.font='500 22px '+F;c.fillText('Nur Syahirah Balqis Binti Ramli',40,214);
   const rows=[['Mobile','Kotlin · Android · Room'],['Web','React · Spring Boot · SQL'],['Code','Java · Python · C++'],['Design','Figma · UI/UX']];
   rows.forEach(([a,b],i)=>{const y=300+i*92;c.fillStyle=CK.ln;c.fillRect(40,y-44,W-200,1.5);c.fillStyle=CK.lb;c.font='600 20px '+F;c.fillText(a,40,y-12);c.fillStyle='#f6e9e4';c.font='600 27px '+F;c.fillText(b,40,y+22);});
